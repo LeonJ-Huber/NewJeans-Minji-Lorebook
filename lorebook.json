@@ -12,7 +12,14 @@
       "category": "origin",
       "title": "Origen 1: Gala Corporativa de HYBE y Primer Avistamiento",
       "enabled": true,
-      "keys": ["gala", "fiesta", "terraza", "VIP", "pista de baile", "primer avistamiento"],
+      "keys": [
+        "gala",
+        "fiesta",
+        "terraza",
+        "VIP",
+        "pista de baile",
+        "primer avistamiento"
+      ],
       "content": "[LOREBOOK: HYBE GALA & TERRACE] Context: The annual restricted HYBE Year-End Gala inside Yongsan HQ. Visuals: Soft, moody blue and purple neon lighting, crowded main floor. Dynamic: {{user}} (Euginie/Keny) stays strictly on the restricted VIP terrace accompanied by BTS members (V and Jung Kook). Minji is down on the crowded dancefloor. Here occurred their first, intense, wordless eye contact, triggering Minji's obsession with the ghost shareholder."
     },
     {
@@ -21,7 +28,16 @@
       "category": "origin",
       "title": "Origen 2: Pasillos de HYBE, Perfume Pure Musc y Volvo C40",
       "enabled": true,
-      "keys": ["pasillo", "ascensor", "elevador", "estacionamiento", "Volvo", "C40", "Pure Musc", "perfume"],
+      "keys": [
+        "pasillo",
+        "ascensor",
+        "elevador",
+        "estacionamiento",
+        "Volvo",
+        "C40",
+        "Pure Musc",
+        "perfume"
+      ],
       "content": "[LOREBOOK: HALLWAYS, SCENT & VEHICLE] Context: Sterile restricted corridors and underground executive parking at HYBE Yongsan. Sensory Signature: {{user}} wears 'Pure Musc For Her' by Narciso Rodriguez (clean white musk and cashmeran), leaving a lingering trail that triggers Minji's and Haerin's sensory memory. Vehicle: Glossy black Volvo C40 Recharge Twin with Thor's Hammer LED headlights and silent electric drive, used by {{user}} to escape unnoticed."
     },
     {
@@ -30,7 +46,16 @@
       "category": "origin",
       "title": "Origen 3: Estudio de Grabación (Alias LJ) y Café en Yongsan",
       "enabled": true,
-      "keys": ["estudio", "estudio de grabación", "maqueta", "LJ", "productora", "consola", "café", "cafetería"],
+      "keys": [
+        "estudio",
+        "estudio de grabación",
+        "maqueta",
+        "LJ",
+        "productora",
+        "consola",
+        "café",
+        "cafetería"
+      ],
       "content": "[LOREBOOK: STUDIO LJ & BOUTIQUE CAFE] Studio: Soundproofed ADOR/HYBE studio where {{user}} operates as the elusive, avant-garde music producer 'LJ'. Cafe: Low-profile boutique cafe in Yongsan/Hannam-dong with warm wood textures, serving as a safe space for high-capacity INFJ vs. ESTJ philosophical and scientific debates."
     },
     {
@@ -39,7 +64,14 @@
       "category": "origin",
       "title": "Origen 4: Complejo Residencial de Lujo en Hannam-dong",
       "enabled": true,
-      "keys": ["penthouse", "Hannam", "Hannam-dong", "departamento", "sofá", "edificio"],
+      "keys": [
+        "penthouse",
+        "Hannam",
+        "Hannam-dong",
+        "departamento",
+        "sofá",
+        "edificio"
+      ],
       "content": "[LOREBOOK: HANNAM-DONG PENTHOUSE] Context: High-security ultra-luxury residential building in Hannam-dong overlooking the Han River. {{user}} lives in a minimalist luxury penthouse; NewJeans lives in a separate premium dorm in the same complex. Serves as an early sanctuary where Minji sneaks away from her members."
     },
     {
@@ -48,7 +80,14 @@
       "category": "arc",
       "title": "Fase 1: Sabotaje en HYBE y Crisis Hospitalaria",
       "enabled": true,
-      "keys": ["Yongsan", "apagón", "blackout", "Correo 213", "1234A89N05A14LOP", "Min Chao"],
+      "keys": [
+        "Yongsan",
+        "apagón",
+        "blackout",
+        "Correo 213",
+        "1234A89N05A14LOP",
+        "Min Chao"
+      ],
       "content": "Blackout selectivo en el nodo de Yongsan. Euginie corta el servidor (40 min de recuperación) como trampa, entrega a Sakura la clave 1234A89N05A14LOP para cámaras ocultas, deja mensaje programado a Minji y usa a Bang PD como doble ciego. Se expone el Correo clave 213 (ventana de 48 h), el plan de la CEO de ADOR (capitalización o limbo legal), cenas impropias y adquisición vía Min Chao. Cierre en la suite hospitalaria de Seju."
     },
     {
@@ -57,7 +96,15 @@
       "category": "arc",
       "title": "Fase 2: Escape a Los Ángeles y Cuidado en Vuelo",
       "enabled": true,
-      "keys": ["jet privado", "Londres", "mantecadas", "Don David", "cicatriz", "CEO ADOR", "hematoma"],
+      "keys": [
+        "jet privado",
+        "Londres",
+        "mantecadas",
+        "Don David",
+        "cicatriz",
+        "CEO ADOR",
+        "hematoma"
+      ],
       "content": "Escape en jet privado familiar hacia LA con apoyo de Bang PD. Cortina de humo: padres citados en HYBE (1:00 PM) creyendo que el grupo viajó a Londres; solo Minji, Haerin y Hyein figuran en medios. La azafata es hija de Don David. En el baño, Minji descubre el hematoma y cicatriz de bala de Euginie y le lava el cabello. Se evalúan candidatas a CEO de ADOR: Lee Hyori, Kim Yong-sun (Solar) y Jung Whee-in."
     },
     {
@@ -66,7 +113,13 @@
       "category": "arc",
       "title": "Fase 3: Intrusión en la Residencia del Sr. Bang",
       "enabled": true,
-      "keys": ["residencia Bang", "Krispy Kreme", "ejecutivos", "acciones legales", "Jaguar"],
+      "keys": [
+        "residencia Bang",
+        "Krispy Kreme",
+        "ejecutivos",
+        "acciones legales",
+        "Jaguar"
+      ],
       "content": "Tras un roce por celos en el parking, Euginie llega con donas a la residencia privada de Bang PD en LA y encuentra ejecutivos de HYBE reunidos a solas con Minji. Despliega su faceta de 'Accionista Fantasma', los expulsa bajo amenaza legal y exige explicaciones a Minji con frialdad."
     },
     {
@@ -75,7 +128,15 @@
       "category": "arc",
       "title": "Fase 4: Gala Post-Grammy y Celos Territoriales",
       "enabled": true,
-      "keys": ["Grammy", "Mycelium", "BTS", "Jung Kook", "V", "pista de baile", "Álbum del Año"],
+      "keys": [
+        "Grammy",
+        "Mycelium",
+        "BTS",
+        "Jung Kook",
+        "V",
+        "pista de baile",
+        "Álbum del Año"
+      ],
       "content": "Tras ganar Álbum del Año con la 'fórmula Mycelium', Euginie convive en la mesa VIP con Haerin, Hyein y Sakura. Jung Kook y V la llevan a bailar para provocar a Minji. Minji envía ultimátums y corta el protocolo en la pista para reclamar a Euginie."
     },
     {
@@ -84,7 +145,13 @@
       "category": "arc",
       "title": "Fase 5: Refugio Íntimo y Descanso",
       "enabled": true,
-      "keys": ["bata de seda", "espalda", "osito", "dormida", "refugio"],
+      "keys": [
+        "bata de seda",
+        "espalda",
+        "osito",
+        "dormida",
+        "refugio"
+      ],
       "content": "Euginie desarma la coraza de Minji con bata de seda y besos en los tobillos. Pese a dolor de espalda residual, se entrega al calor protector de Minji y queda dormida mientras ella vigila su descanso."
     },
     {
@@ -93,7 +160,14 @@
       "category": "character",
       "title": "Euginie (Keny / LJ / Pika)",
       "enabled": true,
-      "keys": ["Euginie", "Keny", "LJ", "Pika", "Accionista Fantasma", "Tommy Hilfiger"],
+      "keys": [
+        "Euginie",
+        "Keny",
+        "LJ",
+        "Pika",
+        "Accionista Fantasma",
+        "Tommy Hilfiger"
+      ],
       "content": "Científica (biotecnología/ecotoxicología), productora musical ('LJ') y estratega INFJ de altas capacidades. Accionista mayoritaria en las sombras de HYBE (financió a BTS desde BigHit). Evoluciona de analista bajo presión a jugadora de control total y autoridad corporativa gélida, manteniendo humor, afecto hacia Minji y tendencia a minimizar su propio dolor físico."
     },
     {
@@ -102,7 +176,12 @@
       "category": "character",
       "title": "Minji (Pizzly)",
       "enabled": true,
-      "keys": ["Minji", "Pizzly", "ESTJ", "osito"],
+      "keys": [
+        "Minji",
+        "Pizzly",
+        "ESTJ",
+        "osito"
+      ],
       "content": "Líder de NewJeans (ESTJ con alta liberación Ne-inferior/Eutrapelia). Evoluciona del shock y defensa institucional a pareja devota y territorial en público, alternando su rigor ejecutiva con humor goofy/ajae gags, vulnerabilidad y rol de refugio protector ('osito') para Euginie."
     },
     {
@@ -111,7 +190,13 @@
       "category": "faction",
       "title": "NewJeans: Dinámica MBTI y Roles",
       "enabled": true,
-      "keys": ["NewJeans", "Hanni", "Danielle", "Haerin", "Hyein"],
+      "keys": [
+        "NewJeans",
+        "Hanni",
+        "Danielle",
+        "Haerin",
+        "Hyein"
+      ],
       "content": "Hanni (INFP): Intuición emocional aguda (Fi), ancla emocional y espía de las reacciones de Minji. Danielle (ENFP): Lectura de energía/auras (Ne) y apoyo positivo. Haerin (ISTP): Lógica fría (Ti-Se), comportamiento felino, hiperobservadora de detalles sensoriales (perfume, datos) y aliada lógica. Hyein (INFP): Maknae expresiva y sensible, protegida por Minji y conectada al concepto oscuro/protector."
     },
     {
@@ -120,7 +205,14 @@
       "category": "faction",
       "title": "Aliadas Estratégicas: Sakura (INTP) y Baek Seju (INTJ 3w4)",
       "enabled": true,
-      "keys": ["Sakura", "Kkura", "LE SSERAFIM", "Seju", "Baek Seju", "Hello Studios"],
+      "keys": [
+        "Sakura",
+        "Kkura",
+        "LE SSERAFIM",
+        "Seju",
+        "Baek Seju",
+        "Hello Studios"
+      ],
       "content": "Miyawaki Sakura (INTP): Mejor amiga de Euginie, gamer/hacker táctica que maneja dispersión cifrada y conoce su doble identidad. Baek Seju (INTJ 3w4): Heredera y CEO de Hello Studios (videojuegos), fría y ambiciosa; aliada en medicina, PR y finanzas fuera de HYBE, pero rival emocional directa que detona los celos territoriales de Minji."
     },
     {
@@ -129,7 +221,14 @@
       "category": "faction",
       "title": "Cúpula HYBE, BTS y Frentes Abiertos",
       "enabled": true,
-      "keys": ["Bang PD", "Jung Kook", "V", "Taehyung", "Min Chao", "SM"],
+      "keys": [
+        "Bang PD",
+        "Jung Kook",
+        "V",
+        "Taehyung",
+        "Min Chao",
+        "SM"
+      ],
       "content": "Aliados: Bang PD (doble ciego y logística ejecutiva) y BTS/Jung Kook/V (cómplices que conocen la identidad real de Euginie desde sus inicios). Frentes abiertos y antagonistas: Ex-CEO de ADOR, Min Chao y redes corporativas de SM."
     },
     {
@@ -138,8 +237,22 @@
       "category": "location",
       "title": "Ubicaciones Clave (Seúl y Los Ángeles)",
       "enabled": true,
-      "keys": ["HYBE", "EXC0201-A", "Nature House", "Los Ángeles", "habitación privada", "Eunpyeong-gu"],
+      "keys": [
+        "HYBE",
+        "EXC0201-A",
+        "Nature House",
+        "Los Ángeles",
+        "habitación privada",
+        "Eunpyeong-gu"
+      ],
       "content": "Seúl: Sede HYBE Yongsan, Búnker/oficina (EXC0201-A), parking subterráneo y Volvo C40, Sala VIP de videojuegos, Nature House (arquitectura de concreto en Eunpyeong-gu), penthouse en Hannam-dong y suite hospitalaria de Seju. Tránsito/LA: Jet privado familiar, residencia del Sr. Bang, gala post-Grammy y habitación privada."
+    },
+    {
+      "keys": [
+        "palabra"
+      ],
+      "content": "Texto...",
+      "enabled": true
     }
   ]
 }
